@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Marvo Titan 98
+Comment=Configure a Marvo Titan 98 KG986W keyboard
+Exec=marvo-kg986w
+Icon=marvo-kg986w
+Terminal=false
+Categories=Settings;HardwareSettings;
